@@ -8,5 +8,5 @@ window.DATES = {
   ecart: "100 €",
   appels: { jours: [2, 3, 4, 5], heures: ["19 h 15", "19 h 45"], sauf: ["2026-12-31", "2027-01-01"] },
   instagram: "https://ig.me/m/nathanpecorillahair",
-  mail: ""
+  mail: "synergy.haireducation@gmail.com"
 };
